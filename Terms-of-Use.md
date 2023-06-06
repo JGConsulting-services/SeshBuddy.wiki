@@ -1,3 +1,5 @@
+# Terms of Use
+
 _Updated 1st June 2023_
 
 ## 1. Purpose and Disclaimer of Liability
